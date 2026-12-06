@@ -39,4 +39,4 @@ GitFlow is strictly enforced on this repository. [GitFlow](https://www.atlassian
 feature -> develop -> master
 
 ## License
-Copyright © November 29, 2026 Konstantin Stolyarenko. All rights reserved.
+Copyright © December 06, 2026 Konstantin Stolyarenko. All rights reserved.
